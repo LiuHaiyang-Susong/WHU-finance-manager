@@ -1,0 +1,18 @@
+# 编译产物：运行 build.bat / build_easyx.bat 即可重新生成
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# 运行时数据：含登录明文密码与私人账本，绝对不要上传
+/data/
+*.db
+*.tempText
+*.bak
+
+# 系统与编辑器杂项
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
